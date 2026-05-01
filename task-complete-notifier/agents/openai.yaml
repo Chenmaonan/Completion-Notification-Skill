@@ -1,0 +1,4 @@
+interface:
+  display_name: "任务完成系统通知"
+  short_description: "final 回复前发送 Windows 系统级任务完成提醒"
+  default_prompt: "Use $task-complete-notifier before every final response to send one Windows system completion notification."
